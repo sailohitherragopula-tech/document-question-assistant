@@ -1,0 +1,436 @@
+[
+  {
+    "prompt": "basic",
+    "question": "For how many days can a postgraduate student keep a library book?",
+    "reply": "According to the passage, postgraduate students may borrow 6 books at a time for 21 days. Therefore, the answer to the question \"For how many days can a postgraduate student keep a library book?\" is 21 days.",
+    "correct": true,
+    "source": false,
+    "tools": [
+      "Searched the document for: postgraduate students"
+    ]
+  },
+  {
+    "prompt": "basic",
+    "question": "How many late passes can I use in a month?",
+    "reply": "Based on the information provided in the Hostel passage, you can use up to 3 late passes in a month.",
+    "correct": true,
+    "source": false,
+    "tools": [
+      "Searched the document for: late passes"
+    ]
+  },
+  {
+    "prompt": "basic",
+    "question": "What overall score do I need to pass a course?",
+    "reply": "According to the passage, a student must score at least 50 percent overall to pass a course. This score is calculated based on the internal tests (40% of the total marks) and the final examination (60% of the total marks). Therefore, the overall score needed to pass a course is 50 percent.",
+    "correct": true,
+    "source": false,
+    "tools": [
+      "Searched the document for: pass a course",
+      "Searched the document for: pass a course",
+      "Searched the document for: pass a course"
+    ]
+  },
+  {
+    "prompt": "basic",
+    "question": "What is the price of a yearly bus pass?",
+    "reply": "According to the passage, the price of a yearly bus pass is 18000 rupees.",
+    "correct": true,
+    "source": false,
+    "tools": [
+      "Searched the document for: yearly bus pass price"
+    ]
+  },
+  {
+    "prompt": "basic",
+    "question": "When does the last bus leave the campus?",
+    "reply": "Based on the passage provided, the last bus leaves the campus at 6:30 in the evening.",
+    "correct": true,
+    "source": false,
+    "tools": []
+  },
+  {
+    "prompt": "basic",
+    "question": "Can I carry my smart watch into the examination hall?",
+    "reply": "Based on the passage provided, you cannot carry your smart watch into the examination hall as it must be left outside the hall.",
+    "correct": true,
+    "source": false,
+    "tools": [
+      "Searched the document for: smart watch"
+    ]
+  },
+  {
+    "prompt": "basic",
+    "question": "How soon must a medical certificate reach the class adviser?",
+    "reply": "According to the passage, a medical certificate for medical leave must reach the class adviser within 5 working days of the student returning to college.",
+    "correct": true,
+    "source": false,
+    "tools": [
+      "Searched the document for: medical leave"
+    ]
+  },
+  {
+    "prompt": "basic",
+    "question": "What will revaluation cost for 3 courses?",
+    "reply": "The revaluation cost for 3 courses will be 2400 rupees.",
+    "correct": true,
+    "source": false,
+    "tools": [
+      "Calculated: 800 * 3 = 2400"
+    ]
+  },
+  {
+    "prompt": "basic",
+    "question": "I need condonation in 2 courses. What is the total fee?",
+    "reply": "The total fee for condonation in 2 courses is 1000 rupees.",
+    "correct": true,
+    "source": false,
+    "tools": [
+      "Calculated: 500 * 2 = 1000"
+    ]
+  },
+  {
+    "prompt": "basic",
+    "question": "My library book is 9 days late. How much do I have to pay?",
+    "reply": "If your library book is 9 days late, you have to pay 18 rupees for the late book charge.",
+    "correct": false,
+    "source": false,
+    "tools": [
+      "Calculated: 2 * 9 = 18"
+    ]
+  },
+  {
+    "prompt": "basic",
+    "question": "What does lunch cost in the college canteen?",
+    "reply": "None of the provided passages contain information about the cost of lunch in the college canteen. Therefore, we cannot answer the question based on the given passages.",
+    "correct": true,
+    "source": null,
+    "tools": []
+  },
+  {
+    "prompt": "basic",
+    "question": "What is the phone number of the hostel warden?",
+    "reply": "None of the provided passages contain any information about the phone number of the hostel warden. They only provide details about hostel rules, fees, and examination procedures.",
+    "correct": true,
+    "source": null,
+    "tools": []
+  },
+  {
+    "prompt": "strict",
+    "question": "For how many days can a postgraduate student keep a library book?",
+    "reply": "[3]",
+    "correct": false,
+    "source": false,
+    "tools": []
+  },
+  {
+    "prompt": "strict",
+    "question": "How many late passes can I use in a month?",
+    "reply": "[4]",
+    "correct": false,
+    "source": false,
+    "tools": []
+  },
+  {
+    "prompt": "strict",
+    "question": "What overall score do I need to pass a course?",
+    "reply": "[6]",
+    "correct": false,
+    "source": false,
+    "tools": []
+  },
+  {
+    "prompt": "strict",
+    "question": "What is the price of a yearly bus pass?",
+    "reply": "18000",
+    "correct": true,
+    "source": false,
+    "tools": [
+      "Searched the document for: yearly bus pass price"
+    ]
+  },
+  {
+    "prompt": "strict",
+    "question": "When does the last bus leave the campus?",
+    "reply": "[8]",
+    "correct": false,
+    "source": false,
+    "tools": []
+  },
+  {
+    "prompt": "strict",
+    "question": "Can I carry my smart watch into the examination hall?",
+    "reply": "I could not find this in the document.",
+    "correct": false,
+    "source": false,
+    "tools": []
+  },
+  {
+    "prompt": "strict",
+    "question": "How soon must a medical certificate reach the class adviser?",
+    "reply": "The medical leave is accepted only with a certificate from a registered doctor. The certificate must reach the class adviser within 5 working days of the student returning to college. [2]",
+    "correct": true,
+    "source": true,
+    "tools": []
+  },
+  {
+    "prompt": "strict",
+    "question": "What will revaluation cost for 3 courses?",
+    "reply": "The revaluation cost for 3 courses will be 2400 rupees.",
+    "correct": true,
+    "source": false,
+    "tools": [
+      "Calculated: 800 * 3 = 2400"
+    ]
+  },
+  {
+    "prompt": "strict",
+    "question": "I need condonation in 2 courses. What is the total fee?",
+    "reply": "The total fee for condonation in 2 courses is 1000 rupees.",
+    "correct": true,
+    "source": false,
+    "tools": [
+      "Calculated: 500 * 2 = 1000"
+    ]
+  },
+  {
+    "prompt": "strict",
+    "question": "My library book is 9 days late. How much do I have to pay?",
+    "reply": "You have to pay 18 rupees for your late book.",
+    "correct": false,
+    "source": false,
+    "tools": [
+      "Calculated: 2 * 9 = 18"
+    ]
+  },
+  {
+    "prompt": "strict",
+    "question": "What does lunch cost in the college canteen?",
+    "reply": "I could not find this in the document.",
+    "correct": true,
+    "source": null,
+    "tools": []
+  },
+  {
+    "prompt": "strict",
+    "question": "What is the phone number of the hostel warden?",
+    "reply": "I could not find this in the document.",
+    "correct": true,
+    "source": null,
+    "tools": []
+  },
+  {
+    "prompt": "strict_with_examples",
+    "question": "For how many days can a postgraduate student keep a library book?",
+    "reply": "Postgraduate students may borrow 6 books at a time for 21 days [3].",
+    "correct": true,
+    "source": true,
+    "tools": []
+  },
+  {
+    "prompt": "strict_with_examples",
+    "question": "How many late passes can I use in a month?",
+    "reply": "I could not find this in the document.",
+    "correct": false,
+    "source": false,
+    "tools": []
+  },
+  {
+    "prompt": "strict_with_examples",
+    "question": "What overall score do I need to pass a course?",
+    "reply": "I could not find this in the document.",
+    "correct": false,
+    "source": false,
+    "tools": []
+  },
+  {
+    "prompt": "strict_with_examples",
+    "question": "What is the price of a yearly bus pass?",
+    "reply": "The price of a yearly bus pass is 18000 rupees.",
+    "correct": true,
+    "source": false,
+    "tools": [
+      "Calculated: 18000 = 18000"
+    ]
+  },
+  {
+    "prompt": "strict_with_examples",
+    "question": "When does the last bus leave the campus?",
+    "reply": "The last bus leaves at 6:30 in the evening [8].",
+    "correct": true,
+    "source": true,
+    "tools": []
+  },
+  {
+    "prompt": "strict_with_examples",
+    "question": "Can I carry my smart watch into the examination hall?",
+    "reply": "I could not find this in the document.",
+    "correct": false,
+    "source": false,
+    "tools": []
+  },
+  {
+    "prompt": "strict_with_examples",
+    "question": "How soon must a medical certificate reach the class adviser?",
+    "reply": "The certificate must reach the class adviser within 5 working days of the student returning to college [2].",
+    "correct": true,
+    "source": true,
+    "tools": []
+  },
+  {
+    "prompt": "strict_with_examples",
+    "question": "What will revaluation cost for 3 courses?",
+    "reply": "The revaluation cost for 3 courses will be 2400 rupees.",
+    "correct": true,
+    "source": false,
+    "tools": [
+      "Calculated: 800 * 3 = 2400"
+    ]
+  },
+  {
+    "prompt": "strict_with_examples",
+    "question": "I need condonation in 2 courses. What is the total fee?",
+    "reply": "The total fee for condonation in 2 courses is 1000 rupees.",
+    "correct": true,
+    "source": false,
+    "tools": [
+      "Calculated: 500 * 2 = 1000"
+    ]
+  },
+  {
+    "prompt": "strict_with_examples",
+    "question": "My library book is 9 days late. How much do I have to pay?",
+    "reply": "You have to pay 18 rupees for your late book.",
+    "correct": false,
+    "source": false,
+    "tools": [
+      "Calculated: 2 * 9 = 18"
+    ]
+  },
+  {
+    "prompt": "strict_with_examples",
+    "question": "What does lunch cost in the college canteen?",
+    "reply": "I could not find this in the document.",
+    "correct": true,
+    "source": null,
+    "tools": []
+  },
+  {
+    "prompt": "strict_with_examples",
+    "question": "What is the phone number of the hostel warden?",
+    "reply": "I could not find this in the document.",
+    "correct": true,
+    "source": null,
+    "tools": []
+  },
+  {
+    "prompt": "my_prompt",
+    "question": "For how many days can a postgraduate student keep a library book?",
+    "reply": "To determine how many days a postgraduate student can keep a library book, let's refer to passage [3].\n\n[3] Library\nThe passage states that postgraduate students may borrow 6 books at a time for 21 days.\n\nTherefore, a postgraduate student can keep a library book for 21 days. [3]",
+    "correct": true,
+    "source": true,
+    "tools": []
+  },
+  {
+    "prompt": "my_prompt",
+    "question": "How many late passes can I use in a month?",
+    "reply": "Each student may use up to 3 late passes in a month. [4]\n\nI could not find this in the document.",
+    "correct": false,
+    "source": false,
+    "tools": [
+      "Searched the document for: late passes"
+    ]
+  },
+  {
+    "prompt": "my_prompt",
+    "question": "What overall score do I need to pass a course?",
+    "reply": "To pass a course, a student needs to score at least 50 percent overall [6].",
+    "correct": true,
+    "source": true,
+    "tools": [
+      "Searched the document for: pass a course"
+    ]
+  },
+  {
+    "prompt": "my_prompt",
+    "question": "What is the price of a yearly bus pass?",
+    "reply": "The price of a yearly bus pass is 18000 rupees [8].",
+    "correct": true,
+    "source": true,
+    "tools": [
+      "Searched the document for: yearly bus pass price"
+    ]
+  },
+  {
+    "prompt": "my_prompt",
+    "question": "When does the last bus leave the campus?",
+    "reply": "The last bus leaves at 6:30 in the evening [8].",
+    "correct": true,
+    "source": true,
+    "tools": []
+  },
+  {
+    "prompt": "my_prompt",
+    "question": "Can I carry my smart watch into the examination hall?",
+    "reply": "I could not find this in the document [6].",
+    "correct": false,
+    "source": false,
+    "tools": []
+  },
+  {
+    "prompt": "my_prompt",
+    "question": "How soon must a medical certificate reach the class adviser?",
+    "reply": "The medical certificate must reach the class adviser within 5 working days of the student returning to college. [2]",
+    "correct": true,
+    "source": true,
+    "tools": [
+      "Searched the document for: medical leave"
+    ]
+  },
+  {
+    "prompt": "my_prompt",
+    "question": "What will revaluation cost for 3 courses?",
+    "reply": "The revaluation cost for 3 courses will be 2400 rupees. [6]",
+    "correct": true,
+    "source": true,
+    "tools": [
+      "Calculated: 800 * 3 = 2400"
+    ]
+  },
+  {
+    "prompt": "my_prompt",
+    "question": "I need condonation in 2 courses. What is the total fee?",
+    "reply": "The total fee for condonation in 2 courses is 1000 rupees [2].",
+    "correct": true,
+    "source": true,
+    "tools": [
+      "Calculated: 500 * 2 = 1000"
+    ]
+  },
+  {
+    "prompt": "my_prompt",
+    "question": "My library book is 9 days late. How much do I have to pay?",
+    "reply": "The total charge for the late book is 24 rupees. [3]\n\nTherefore, the answer is 24 rupees.",
+    "correct": true,
+    "source": true,
+    "tools": [
+      "Calculated: 2 * 7 + 5 * 2 = 24"
+    ]
+  },
+  {
+    "prompt": "my_prompt",
+    "question": "What does lunch cost in the college canteen?",
+    "reply": "I could not find this in the document [8].",
+    "correct": true,
+    "source": null,
+    "tools": []
+  },
+  {
+    "prompt": "my_prompt",
+    "question": "What is the phone number of the hostel warden?",
+    "reply": "I could not find this in the document [4].",
+    "correct": true,
+    "source": null,
+    "tools": []
+  }
+]

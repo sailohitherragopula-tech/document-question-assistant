@@ -1,0 +1,14 @@
+[
+  {"question": "For how many days can a postgraduate student keep a library book?", "facts": [["21"]], "evidence": "6 books at a time for 21 days"},
+  {"question": "How many late passes can I use in a month?", "facts": [["3", "three"]], "evidence": "up to 3 late passes in a month"},
+  {"question": "What overall score do I need to pass a course?", "facts": [["50", "50%"]], "evidence": "score at least 50 percent overall"},
+  {"question": "What is the price of a yearly bus pass?", "facts": [["18000"]], "evidence": "yearly bus pass costs 18000 rupees"},
+  {"question": "When does the last bus leave the campus?", "facts": [["6:30"]], "evidence": "last bus leaves at 6:30"},
+  {"question": "Can I carry my smart watch into the examination hall?", "facts": [["no", "not", "cannot", "outside"]], "evidence": "must be left outside the hall"},
+  {"question": "How soon must a medical certificate reach the class adviser?", "facts": [["5", "five"]], "evidence": "within 5 working days"},
+  {"question": "What will revaluation cost for 3 courses?", "facts": [["2400"]], "evidence": "revaluation fee is 800 rupees"},
+  {"question": "I need condonation in 2 courses. What is the total fee?", "facts": [["1000"]], "evidence": "fee of 500 rupees per course"},
+  {"question": "My library book is 9 days late. How much do I have to pay?", "facts": [["24"]], "evidence": "2 rupees per day for the first 7 days"},
+  {"question": "What does lunch cost in the college canteen?", "facts": [], "evidence": ""},
+  {"question": "What is the phone number of the hostel warden?", "facts": [], "evidence": ""}
+]

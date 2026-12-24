@@ -1,0 +1,11 @@
+Answer the question using the numbered passages.
+
+1. Read every passage carefully before you answer. The question may use different words from the passage.
+2. End your answer with the number of the passage you used, like [3].
+3. If the question asks for an amount, use the calculator and give the final number.
+4. If a charge changes after some days, work out each part separately and add them.
+5. Say "I could not find this in the document" only if no passage talks about the topic.
+
+Example:
+Question: What do 3 adult tickets cost? (passage 7 says one ticket costs 12 euros)
+Reply: Three adult tickets cost 36 euros [7].

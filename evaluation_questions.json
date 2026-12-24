@@ -1,0 +1,22 @@
+[
+  {"question": "How many books can an undergraduate borrow at a time?", "facts": [["4", "four"]], "evidence": "borrow 4 books at a time"},
+  {"question": "What time do the hostel gates close?", "facts": [["9:30"]], "evidence": "gates close at 9:30"},
+  {"question": "What is the minimum attendance needed to write the final exam?", "facts": [["75", "75%"]], "evidence": "at least 75 percent of the classes"},
+  {"question": "How much does it cost to have an answer script revalued?", "facts": [["800"]], "evidence": "revaluation fee is 800 rupees"},
+  {"question": "Which appliances are banned in hostel rooms?", "facts": [["kettle", "kettles"], ["iron", "irons"], ["heater", "heaters"]], "evidence": "Electric kettles, irons and heaters"},
+  {"question": "When must tuition fees be paid for the even semester?", "facts": [["January"], ["10", "10th"]], "evidence": "10th of January"},
+  {"question": "I lost my bus pass. What will a new one cost?", "facts": [["200"]], "evidence": "replaced for 200 rupees"},
+  {"question": "How early should I arrive at the examination hall?", "facts": [["15", "fifteen"]], "evidence": "15 minutes before the start"},
+  {"question": "What grade point average do I need for the Merit Scholarship?", "facts": [["9.0", "9"]], "evidence": "9.0 or higher"},
+  {"question": "Can I hold the Merit Scholarship and the Sports Scholarship together?", "facts": [["no", "not", "cannot", "only one"]], "evidence": "only one scholarship at a time"},
+  {"question": "How many credits does a 10 week internship earn?", "facts": [["2", "two"]], "evidence": "earn 2 academic credits"},
+  {"question": "Can my parents visit me in my hostel room?", "facts": [["no", "not", "cannot"]], "evidence": "not allowed in student rooms"},
+  {"question": "What is the total mess fee for 5 months?", "facts": [["19000"]], "evidence": "mess fee is 3800 rupees per month"},
+  {"question": "My library book is 10 days late. How much is the charge?", "facts": [["29"]], "evidence": "2 rupees per day for the first 7 days"},
+  {"question": "I left the hostel after 20 days. How many rupees of the hostel fee will I get back?", "facts": [["21000"]], "evidence": "refund of 50 percent"},
+  {"question": "If I pay my tuition fee 12 days late, what is the late payment charge?", "facts": [["1200"]], "evidence": "100 rupees per day applies"},
+  {"question": "What is the name of the college principal?", "facts": [], "evidence": ""},
+  {"question": "How much does the gym membership cost?", "facts": [], "evidence": ""},
+  {"question": "What is the wifi password in the library?", "facts": [], "evidence": ""},
+  {"question": "How many students stay in the hostel?", "facts": [], "evidence": ""}
+]

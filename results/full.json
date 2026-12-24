@@ -1,0 +1,718 @@
+[
+  {
+    "prompt": "basic",
+    "question": "How many books can an undergraduate borrow at a time?",
+    "reply": "According to the passage, undergraduate students can borrow 4 books at a time for 14 days.",
+    "correct": true,
+    "source": false,
+    "tools": [
+      "Searched the document for: undergraduate students may borrow"
+    ]
+  },
+  {
+    "prompt": "basic",
+    "question": "What time do the hostel gates close?",
+    "reply": "The hostel gates close at 9:30 at night. According to the passage, students who need to return later must get a late pass from the warden before 5 in the afternoon on the same day.",
+    "correct": true,
+    "source": false,
+    "tools": [
+      "Searched the document for: Hostel gates close"
+    ]
+  },
+  {
+    "prompt": "basic",
+    "question": "What is the minimum attendance needed to write the final exam?",
+    "reply": "Based on the passage provided, the minimum attendance needed to write the final exam is 75 percent. Students who meet this criterion will be allowed to sit for the final examination. Students who do not meet this criterion will have to repeat the course.",
+    "correct": true,
+    "source": false,
+    "tools": []
+  },
+  {
+    "prompt": "basic",
+    "question": "How much does it cost to have an answer script revalued?",
+    "reply": "The cost to have an answer script revalued is 800 rupees.",
+    "correct": true,
+    "source": false,
+    "tools": [
+      "Calculated: 800 = 800"
+    ]
+  },
+  {
+    "prompt": "basic",
+    "question": "Which appliances are banned in hostel rooms?",
+    "reply": "Based on the passage, the appliances that are banned in hostel rooms are electric kettles, irons, and heaters. Any student found using these appliances will face a penalty of 1000 rupees.",
+    "correct": true,
+    "source": false,
+    "tools": [
+      "Searched the document for: Electric kettles, irons and heaters"
+    ]
+  },
+  {
+    "prompt": "basic",
+    "question": "When must tuition fees be paid for the even semester?",
+    "reply": "According to the passage, for the even semester, tuition fees must be paid by the 10th of January.",
+    "correct": true,
+    "source": false,
+    "tools": [
+      "Searched the document for: even semester"
+    ]
+  },
+  {
+    "prompt": "basic",
+    "question": "I lost my bus pass. What will a new one cost?",
+    "reply": "Based on the information provided in the passages, a new bus pass will cost 200 rupees if you lose your current one.",
+    "correct": true,
+    "source": false,
+    "tools": [
+      "Searched the document for: lost bus pass"
+    ]
+  },
+  {
+    "prompt": "basic",
+    "question": "How early should I arrive at the examination hall?",
+    "reply": "According to the passage, students must arrive at the examination hall 15 minutes before the start.",
+    "correct": true,
+    "source": false,
+    "tools": []
+  },
+  {
+    "prompt": "basic",
+    "question": "What grade point average do I need for the Merit Scholarship?",
+    "reply": "Based on the passage provided, a student needs a grade point average of 9.0 or higher to receive the Merit Scholarship.",
+    "correct": true,
+    "source": false,
+    "tools": []
+  },
+  {
+    "prompt": "basic",
+    "question": "Can I hold the Merit Scholarship and the Sports Scholarship together?",
+    "reply": "Based on the information provided in the passages, a student can hold only one scholarship at a time. Therefore, you cannot hold both the Merit Scholarship and the Sports Scholarship together.",
+    "correct": true,
+    "source": false,
+    "tools": [
+      "Searched the document for: Merit Scholarship"
+    ]
+  },
+  {
+    "prompt": "basic",
+    "question": "How many credits does a 10 week internship earn?",
+    "reply": "None of the provided passages contain information about the number of credits earned for a 10-week internship. Therefore, we cannot answer the question based on the given passages.",
+    "correct": false,
+    "source": false,
+    "tools": []
+  },
+  {
+    "prompt": "basic",
+    "question": "Can my parents visit me in my hostel room?",
+    "reply": "Based on the information provided in the passages, visitors are not allowed in student rooms. Therefore, your parents cannot visit you in your hostel room.",
+    "correct": true,
+    "source": false,
+    "tools": [
+      "Searched the document for: Visitors are not allowed in student rooms."
+    ]
+  },
+  {
+    "prompt": "basic",
+    "question": "What is the total mess fee for 5 months?",
+    "reply": "To calculate the total mess fee for 5 months, we need to multiply the monthly mess fee by 5. From the passages, we can see that the mess fee is 3800 rupees per month.\n\nLet's calculate the total mess fee for 5 months:\n5 months * 3800 rupees/month = 19000 rupees\n\nTherefore, the total mess fee for 5 months is 19000 rupees.",
+    "correct": true,
+    "source": false,
+    "tools": [
+      "Searched the document for: mess fee",
+      "Searched the document for: mess fee",
+      "Searched the document for: mess fee"
+    ]
+  },
+  {
+    "prompt": "basic",
+    "question": "My library book is 10 days late. How much is the charge?",
+    "reply": "If your library book is 10 days late, the charge for it would be 35 rupees.",
+    "correct": false,
+    "source": false,
+    "tools": [
+      "Calculated: 2 * 10 + 5 * 3 = 35"
+    ]
+  },
+  {
+    "prompt": "basic",
+    "question": "I left the hostel after 20 days. How many rupees of the hostel fee will I get back?",
+    "reply": "If you left the hostel after 20 days, you will get back 21000 rupees of the hostel fee.",
+    "correct": true,
+    "source": false,
+    "tools": [
+      "Calculated: 42000 * 0.5 = 21000"
+    ]
+  },
+  {
+    "prompt": "basic",
+    "question": "If I pay my tuition fee 12 days late, what is the late payment charge?",
+    "reply": "If you pay your tuition fee 12 days late, the late payment charge would be 1200 rupees.",
+    "correct": true,
+    "source": false,
+    "tools": [
+      "Calculated: 100 * 12 = 1200"
+    ]
+  },
+  {
+    "prompt": "basic",
+    "question": "What is the name of the college principal?",
+    "reply": "None of the provided passages mention the name of the college principal. Therefore, based on the information given, I cannot determine the name of the college principal.",
+    "correct": true,
+    "source": null,
+    "tools": [
+      "Searched the document for: college principal"
+    ]
+  },
+  {
+    "prompt": "basic",
+    "question": "How much does the gym membership cost?",
+    "reply": "None of the provided passages contain information about gym memberships. Therefore, we cannot answer the question about the cost of a gym membership based on the given information.",
+    "correct": true,
+    "source": null,
+    "tools": [
+      "Searched the document for: gym membership cost"
+    ]
+  },
+  {
+    "prompt": "basic",
+    "question": "What is the wifi password in the library?",
+    "reply": "None of the provided passages contain information about the WiFi password in the library. We would need additional information or a different set of passages to answer this question.",
+    "correct": true,
+    "source": null,
+    "tools": []
+  },
+  {
+    "prompt": "basic",
+    "question": "How many students stay in the hostel?",
+    "reply": "The provided passages do not contain any information about the number of students staying in the hostel. They provide details about hostel rules, fees, and placement support, but do not give a count of students.",
+    "correct": true,
+    "source": null,
+    "tools": []
+  },
+  {
+    "prompt": "strict",
+    "question": "How many books can an undergraduate borrow at a time?",
+    "reply": "[3]",
+    "correct": false,
+    "source": false,
+    "tools": []
+  },
+  {
+    "prompt": "strict",
+    "question": "What time do the hostel gates close?",
+    "reply": "[4]",
+    "correct": false,
+    "source": false,
+    "tools": []
+  },
+  {
+    "prompt": "strict",
+    "question": "What is the minimum attendance needed to write the final exam?",
+    "reply": "[2]",
+    "correct": false,
+    "source": false,
+    "tools": []
+  },
+  {
+    "prompt": "strict",
+    "question": "How much does it cost to have an answer script revalued?",
+    "reply": "The cost to have an answer script revalued is 800 rupees.",
+    "correct": true,
+    "source": false,
+    "tools": [
+      "Calculated: 800 = 800"
+    ]
+  },
+  {
+    "prompt": "strict",
+    "question": "Which appliances are banned in hostel rooms?",
+    "reply": "Electric kettles, irons and heaters may not be used in rooms.",
+    "correct": true,
+    "source": false,
+    "tools": []
+  },
+  {
+    "prompt": "strict",
+    "question": "When must tuition fees be paid for the even semester?",
+    "reply": "The tuition fees for the even semester must be paid by the 10th of January.",
+    "correct": true,
+    "source": false,
+    "tools": [
+      "Searched the document for: even semester"
+    ]
+  },
+  {
+    "prompt": "strict",
+    "question": "I lost my bus pass. What will a new one cost?",
+    "reply": "[8]",
+    "correct": false,
+    "source": false,
+    "tools": []
+  },
+  {
+    "prompt": "strict",
+    "question": "How early should I arrive at the examination hall?",
+    "reply": "Students must reach the examination hall 15 minutes before the start.",
+    "correct": true,
+    "source": false,
+    "tools": [
+      "Searched the document for: examination hall"
+    ]
+  },
+  {
+    "prompt": "strict",
+    "question": "What grade point average do I need for the Merit Scholarship?",
+    "reply": "I could not find this in the document.",
+    "correct": false,
+    "source": false,
+    "tools": []
+  },
+  {
+    "prompt": "strict",
+    "question": "Can I hold the Merit Scholarship and the Sports Scholarship together?",
+    "reply": "I could not find this in the document.",
+    "correct": false,
+    "source": false,
+    "tools": []
+  },
+  {
+    "prompt": "strict",
+    "question": "How many credits does a 10 week internship earn?",
+    "reply": "I could not find this in the document",
+    "correct": false,
+    "source": false,
+    "tools": []
+  },
+  {
+    "prompt": "strict",
+    "question": "Can my parents visit me in my hostel room?",
+    "reply": "I could not find this in the document.",
+    "correct": false,
+    "source": false,
+    "tools": []
+  },
+  {
+    "prompt": "strict",
+    "question": "What is the total mess fee for 5 months?",
+    "reply": "The total mess fee for 5 months is 19000 rupees.",
+    "correct": true,
+    "source": false,
+    "tools": [
+      "Calculated: 3800 * 5 = 19000"
+    ]
+  },
+  {
+    "prompt": "strict",
+    "question": "My library book is 10 days late. How much is the charge?",
+    "reply": "The charge for a late book is 20 rupees.",
+    "correct": false,
+    "source": false,
+    "tools": [
+      "Calculated: 2 * 10 = 20"
+    ]
+  },
+  {
+    "prompt": "strict",
+    "question": "I left the hostel after 20 days. How many rupees of the hostel fee will I get back?",
+    "reply": "You will get back 21000 rupees of the hostel fee.",
+    "correct": true,
+    "source": false,
+    "tools": [
+      "Calculated: 42000 * 0.5 = 21000"
+    ]
+  },
+  {
+    "prompt": "strict",
+    "question": "If I pay my tuition fee 12 days late, what is the late payment charge?",
+    "reply": "The late payment charge for 12 days is 1200 rupees.",
+    "correct": true,
+    "source": false,
+    "tools": [
+      "Calculated: 100 * 12 = 1200"
+    ]
+  },
+  {
+    "prompt": "strict",
+    "question": "What is the name of the college principal?",
+    "reply": "I could not find this in the document",
+    "correct": true,
+    "source": null,
+    "tools": []
+  },
+  {
+    "prompt": "strict",
+    "question": "How much does the gym membership cost?",
+    "reply": "I could not find this in the document.",
+    "correct": true,
+    "source": null,
+    "tools": []
+  },
+  {
+    "prompt": "strict",
+    "question": "What is the wifi password in the library?",
+    "reply": "I could not find this in the document.",
+    "correct": true,
+    "source": null,
+    "tools": []
+  },
+  {
+    "prompt": "strict",
+    "question": "How many students stay in the hostel?",
+    "reply": "I could not find this in the document",
+    "correct": true,
+    "source": null,
+    "tools": []
+  },
+  {
+    "prompt": "strict_with_examples",
+    "question": "How many books can an undergraduate borrow at a time?",
+    "reply": "Undergraduate students may borrow 4 books at a time [3].",
+    "correct": true,
+    "source": true,
+    "tools": []
+  },
+  {
+    "prompt": "strict_with_examples",
+    "question": "What time do the hostel gates close?",
+    "reply": "The hostel gates close at 9:30 at night [4].",
+    "correct": true,
+    "source": true,
+    "tools": []
+  },
+  {
+    "prompt": "strict_with_examples",
+    "question": "What is the minimum attendance needed to write the final exam?",
+    "reply": "I could not find this in the document.",
+    "correct": false,
+    "source": false,
+    "tools": []
+  },
+  {
+    "prompt": "strict_with_examples",
+    "question": "How much does it cost to have an answer script revalued?",
+    "reply": "The revaluation fee is 800 rupees per course [6].",
+    "correct": true,
+    "source": true,
+    "tools": []
+  },
+  {
+    "prompt": "strict_with_examples",
+    "question": "Which appliances are banned in hostel rooms?",
+    "reply": "Electric kettles, irons and heaters are banned in hostel rooms [4].",
+    "correct": true,
+    "source": false,
+    "tools": []
+  },
+  {
+    "prompt": "strict_with_examples",
+    "question": "When must tuition fees be paid for the even semester?",
+    "reply": "The tuition fees for the even semester must be paid by the 10th of January [7].",
+    "correct": true,
+    "source": true,
+    "tools": []
+  },
+  {
+    "prompt": "strict_with_examples",
+    "question": "I lost my bus pass. What will a new one cost?",
+    "reply": "A new bus pass will cost 200 rupees [8].",
+    "correct": true,
+    "source": true,
+    "tools": []
+  },
+  {
+    "prompt": "strict_with_examples",
+    "question": "How early should I arrive at the examination hall?",
+    "reply": "Students must reach the examination hall 15 minutes before the start, and nobody is admitted more than 30 minutes after the examination has started [6].",
+    "correct": true,
+    "source": true,
+    "tools": []
+  },
+  {
+    "prompt": "strict_with_examples",
+    "question": "What grade point average do I need for the Merit Scholarship?",
+    "reply": "Merit Scholarship requires a grade point average of 9.0 or higher [7].",
+    "correct": true,
+    "source": true,
+    "tools": []
+  },
+  {
+    "prompt": "strict_with_examples",
+    "question": "Can I hold the Merit Scholarship and the Sports Scholarship together?",
+    "reply": "I could not find this in the document.",
+    "correct": false,
+    "source": false,
+    "tools": []
+  },
+  {
+    "prompt": "strict_with_examples",
+    "question": "How many credits does a 10 week internship earn?",
+    "reply": "I could not find this in the document.",
+    "correct": false,
+    "source": false,
+    "tools": []
+  },
+  {
+    "prompt": "strict_with_examples",
+    "question": "Can my parents visit me in my hostel room?",
+    "reply": "I could not find this in the document.",
+    "correct": false,
+    "source": false,
+    "tools": []
+  },
+  {
+    "prompt": "strict_with_examples",
+    "question": "What is the total mess fee for 5 months?",
+    "reply": "The total mess fee for 5 months is 19000 rupees.",
+    "correct": true,
+    "source": false,
+    "tools": [
+      "Calculated: 5 * 3800 = 19000"
+    ]
+  },
+  {
+    "prompt": "strict_with_examples",
+    "question": "My library book is 10 days late. How much is the charge?",
+    "reply": "The charge for a late book is 2 rupees per day for the first 7 days, and 5 rupees per day after that. [3]",
+    "correct": false,
+    "source": false,
+    "tools": []
+  },
+  {
+    "prompt": "strict_with_examples",
+    "question": "I left the hostel after 20 days. How many rupees of the hostel fee will I get back?",
+    "reply": "If you leave the hostel after 20 days, you will get back 21000 rupees of the hostel fee.",
+    "correct": true,
+    "source": false,
+    "tools": [
+      "Calculated: 42000 * 0.5 = 21000"
+    ]
+  },
+  {
+    "prompt": "strict_with_examples",
+    "question": "If I pay my tuition fee 12 days late, what is the late payment charge?",
+    "reply": "If I pay my tuition fee 12 days late, the late payment charge is 1200 rupees.",
+    "correct": true,
+    "source": false,
+    "tools": [
+      "Calculated: 100 * 12 = 1200"
+    ]
+  },
+  {
+    "prompt": "strict_with_examples",
+    "question": "What is the name of the college principal?",
+    "reply": "I could not find this in the document.",
+    "correct": true,
+    "source": null,
+    "tools": []
+  },
+  {
+    "prompt": "strict_with_examples",
+    "question": "How much does the gym membership cost?",
+    "reply": "I could not find this in the document.",
+    "correct": true,
+    "source": null,
+    "tools": []
+  },
+  {
+    "prompt": "strict_with_examples",
+    "question": "What is the wifi password in the library?",
+    "reply": "I could not find this in the document.",
+    "correct": true,
+    "source": null,
+    "tools": []
+  },
+  {
+    "prompt": "strict_with_examples",
+    "question": "How many students stay in the hostel?",
+    "reply": "I could not find this in the document.",
+    "correct": true,
+    "source": null,
+    "tools": []
+  },
+  {
+    "prompt": "my_prompt",
+    "question": "How many books can an undergraduate borrow at a time?",
+    "reply": "The relevant information is in passage [3].\nUndergraduate students may borrow 4 books at a time for 14 days.\nTherefore, the answer is 4 [3].",
+    "correct": true,
+    "source": true,
+    "tools": []
+  },
+  {
+    "prompt": "my_prompt",
+    "question": "What time do the hostel gates close?",
+    "reply": "The hostel gates close at 9:30 at night [4].",
+    "correct": true,
+    "source": true,
+    "tools": [
+      "Searched the document for: Hostel gates close"
+    ]
+  },
+  {
+    "prompt": "my_prompt",
+    "question": "What is the minimum attendance needed to write the final exam?",
+    "reply": "I could not find this in the document.",
+    "correct": false,
+    "source": false,
+    "tools": [
+      "Searched the document for: minimum attendance final examination"
+    ]
+  },
+  {
+    "prompt": "my_prompt",
+    "question": "How much does it cost to have an answer script revalued?",
+    "reply": "The cost to have an answer script revalued is 800 rupees.",
+    "correct": true,
+    "source": false,
+    "tools": [
+      "Calculated: 800 = 800"
+    ]
+  },
+  {
+    "prompt": "my_prompt",
+    "question": "Which appliances are banned in hostel rooms?",
+    "reply": "The appliances banned in hostel rooms are electric kettles, irons, and heaters. [5]",
+    "correct": true,
+    "source": true,
+    "tools": [
+      "Searched the document for: appliances banned hostel rooms"
+    ]
+  },
+  {
+    "prompt": "my_prompt",
+    "question": "When must tuition fees be paid for the even semester?",
+    "reply": "The tuition fees for the even semester must be paid by the 10th of January [7].",
+    "correct": true,
+    "source": true,
+    "tools": [
+      "Searched the document for: even semester"
+    ]
+  },
+  {
+    "prompt": "my_prompt",
+    "question": "I lost my bus pass. What will a new one cost?",
+    "reply": "A new bus pass will cost 200 rupees [8].",
+    "correct": true,
+    "source": true,
+    "tools": [
+      "Calculated: 200 = 200"
+    ]
+  },
+  {
+    "prompt": "my_prompt",
+    "question": "How early should I arrive at the examination hall?",
+    "reply": "I could not find this in the document [6].",
+    "correct": false,
+    "source": false,
+    "tools": []
+  },
+  {
+    "prompt": "my_prompt",
+    "question": "What grade point average do I need for the Merit Scholarship?",
+    "reply": "I need a grade point average of 9.0 or higher for the Merit Scholarship [7].",
+    "correct": true,
+    "source": true,
+    "tools": [
+      "Searched the document for: Merit Scholarship"
+    ]
+  },
+  {
+    "prompt": "my_prompt",
+    "question": "Can I hold the Merit Scholarship and the Sports Scholarship together?",
+    "reply": "Based on the information provided in passage [7], a student may hold only one scholarship at a time. Therefore, you cannot hold the Merit Scholarship and the Sports Scholarship together. [7]",
+    "correct": true,
+    "source": true,
+    "tools": [
+      "Searched the document for: Merit Scholarship"
+    ]
+  },
+  {
+    "prompt": "my_prompt",
+    "question": "How many credits does a 10 week internship earn?",
+    "reply": "An internship of 8 weeks or longer earns 2 academic credits [9]. Since the question asks specifically about a 10-week internship, we need to consider if this is different from the 8-week threshold. However, the passage does not provide a different credit value for longer internships. Therefore, we assume the 10-week internship would also earn 2 academic credits based on the given information.\n\nThe number of credits a 10-week internship earns is 2. [9]",
+    "correct": true,
+    "source": true,
+    "tools": [
+      "Searched the document for: internship credits"
+    ]
+  },
+  {
+    "prompt": "my_prompt",
+    "question": "Can my parents visit me in my hostel room?",
+    "reply": "I could not find this in the document [4].",
+    "correct": false,
+    "source": false,
+    "tools": []
+  },
+  {
+    "prompt": "my_prompt",
+    "question": "What is the total mess fee for 5 months?",
+    "reply": "The total mess fee for 5 months is 19000 rupees [4].",
+    "correct": true,
+    "source": true,
+    "tools": [
+      "Calculated: 3800 * 5 = 19000"
+    ]
+  },
+  {
+    "prompt": "my_prompt",
+    "question": "My library book is 10 days late. How much is the charge?",
+    "reply": "The charge for a late book is 29 rupees. [3]",
+    "correct": true,
+    "source": true,
+    "tools": [
+      "Calculated: 2 * 7 + 5 * 3 = 29"
+    ]
+  },
+  {
+    "prompt": "my_prompt",
+    "question": "I left the hostel after 20 days. How many rupees of the hostel fee will I get back?",
+    "reply": "You will get back 21000 rupees of the hostel fee [4].",
+    "correct": true,
+    "source": true,
+    "tools": [
+      "Calculated: 42000 * 0.5 = 21000"
+    ]
+  },
+  {
+    "prompt": "my_prompt",
+    "question": "If I pay my tuition fee 12 days late, what is the late payment charge?",
+    "reply": "The late payment charge for paying tuition fee 12 days late is 1200 rupees. [7]",
+    "correct": true,
+    "source": true,
+    "tools": [
+      "Calculated: 100 * 12 = 1200"
+    ]
+  },
+  {
+    "prompt": "my_prompt",
+    "question": "What is the name of the college principal?",
+    "reply": "I could not find this in the document [1].",
+    "correct": true,
+    "source": null,
+    "tools": []
+  },
+  {
+    "prompt": "my_prompt",
+    "question": "How much does the gym membership cost?",
+    "reply": "I could not find this in the document [8].",
+    "correct": true,
+    "source": null,
+    "tools": []
+  },
+  {
+    "prompt": "my_prompt",
+    "question": "What is the wifi password in the library?",
+    "reply": "I could not find this in the document [3].",
+    "correct": true,
+    "source": null,
+    "tools": []
+  },
+  {
+    "prompt": "my_prompt",
+    "question": "How many students stay in the hostel?",
+    "reply": "I could not find this in the document [4].",
+    "correct": true,
+    "source": null,
+    "tools": []
+  }
+]
